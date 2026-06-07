@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#3D9BE9"/>
+  <!-- Stilisert lysbolt / A -->
+  <path d="M16 5 L9 19 H14.5 L13 27 L23 13 H17.5 L19 5 Z"
+        fill="white"
+        stroke="none"/>
+</svg>
