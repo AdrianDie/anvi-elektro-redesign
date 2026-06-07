@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontakt Anvi Elektro AS — vi er din lokale elektriker i Harstad, Narvik, Tjeldsund og Evenes.">
+  <meta name="theme-color" content="#DFDCD8">
+  <title>Kontakt oss | Anvi Elektro AS</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%233D9BE9'/><path d='M10 22 L16 8 L22 22 M13 17 H19' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="https://static.wixstatic.com/media/5cc71f_9879375fe9874569adaafe45ba5d0135~mv2.png/v1/fill/w_226,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/AnviLogoSvart-removebg-preview.png" alt="Anvi Elektro" width="180" height="71">
+      </a>
+      <nav class="site-nav" aria-label="Navigasjon">
+        <a href="index.html" class="nav-link">Hjem</a>
+        <a href="tjenester.html" class="nav-link">Tjenester</a>
+        <a href="kontakt.html" class="nav-link active">Kontakt oss</a>
+        <a href="kontakt.html" class="btn btn-primary" style="margin-left:8px; padding:10px 22px; font-size:14px;">Fa tilbud</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigasjon">
+  <a href="index.html" class="nav-link">Hjem</a>
+  <a href="tjenester.html" class="nav-link">Tjenester</a>
+  <a href="kontakt.html" class="nav-link active">Kontakt oss</a>
+  <a href="kontakt.html" class="btn btn-primary" style="margin-top:8px;">Fa tilbud</a>
+</nav>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" style="padding-top: calc(76px + clamp(60px, 8vw, 100px));">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- INFO -->
+      <div>
+        <p class="about-label reveal" style="margin-bottom:12px;">Kontakt</p>
+        <h1 class="about-title reveal" style="margin-bottom:28px;">KONTAKT OSS</h1>
+
+        <div class="contact-info-block reveal">
+          <p class="contact-info-label">Adresse</p>
+          <p class="contact-info-value">Astafjordveien 500<br>9446 Grovfjord</p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <p class="contact-info-label">Dekningsomrade</p>
+          <p class="contact-info-value">Harstad, Narvik, Tjeldsund, Evenes</p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <p class="contact-info-label">Organisasjonsnummer</p>
+          <p class="contact-info-value">Anvi Elektro AS</p>
+        </div>
+
+        <div style="margin-top:36px;" class="reveal">
+          <div class="about-areas">
+            <span class="area-tag">Harstad</span>
+            <span class="area-tag">Narvik</span>
+            <span class="area-tag">Tjeldsund</span>
+            <span class="area-tag">Evenes</span>
+            <span class="area-tag">Grovfjord</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="reveal">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label class="form-label" for="name">Navn</label>
+            <input class="form-input" type="text" id="name" name="name" placeholder="Ditt navn" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">E-post</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="din@epost.no" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="phone">Telefon</label>
+            <input class="form-input" type="tel" id="phone" name="phone" placeholder="+47 xxx xx xxx">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Melding</label>
+            <textarea class="form-input" id="message" name="message" placeholder="Beskriv hva du trenger hjelp med..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; padding:16px;">
+            Send melding
+          </button>
+          <p id="formSuccess" style="display:none; color:#2a7ec7; font-weight:600; text-align:center; margin-top:8px;">
+            Takk! Vi tar kontakt snart.
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer" style="margin-top: clamp(80px, 10vw, 140px);">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="https://static.wixstatic.com/media/5cc71f_9879375fe9874569adaafe45ba5d0135~mv2.png/v1/fill/w_226,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/AnviLogoSvart-removebg-preview.png" alt="Anvi Elektro" width="140" height="55">
+        </div>
+        <p class="footer-tagline">Erfaren elektriker i Harstad-regionen. Vi er der nar du trenger oss.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Navigasjon</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Hjem</a></li>
+          <li><a href="tjenester.html">Tjenester</a></li>
+          <li><a href="kontakt.html">Kontakt oss</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Kontakt</h3>
+        <p class="footer-contact-item">Astafjordveien 500<br>9446 Grovfjord</p>
+        <p class="footer-contact-item">Dekningsomrade: Harstad, Narvik, Tjeldsund, Evenes</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy;2024 Anvi Elektro AS</p>
+      <p class="footer-credit">Nettside levert av <a href="https://dmarketing.no" target="_blank" rel="noopener">Dietrichs Marketing</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  document.getElementById('formSuccess').style.display = 'block';
+  e.target.reset();
+}
+</script>
+</body>
+</html>

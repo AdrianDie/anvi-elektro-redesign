@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tjenester fra Anvi Elektro AS — belysning, varme, smarthus, sikringsskap, elbillading og maritim elektro.">
+  <meta name="theme-color" content="#DFDCD8">
+  <title>Tjenester | Anvi Elektro AS</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%233D9BE9'/><path d='M10 22 L16 8 L22 22 M13 17 H19' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="https://static.wixstatic.com/media/5cc71f_9879375fe9874569adaafe45ba5d0135~mv2.png/v1/fill/w_226,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/AnviLogoSvart-removebg-preview.png" alt="Anvi Elektro" width="180" height="71">
+      </a>
+      <nav class="site-nav" aria-label="Navigasjon">
+        <a href="index.html" class="nav-link">Hjem</a>
+        <a href="tjenester.html" class="nav-link active">Tjenester</a>
+        <a href="kontakt.html" class="nav-link">Kontakt oss</a>
+        <a href="kontakt.html" class="btn btn-primary" style="margin-left:8px; padding:10px 22px; font-size:14px;">Fa tilbud</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigasjon">
+  <a href="index.html" class="nav-link">Hjem</a>
+  <a href="tjenester.html" class="nav-link active">Tjenester</a>
+  <a href="kontakt.html" class="nav-link">Kontakt oss</a>
+  <a href="kontakt.html" class="btn btn-primary" style="margin-top:8px;">Fa tilbud</a>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header" style="padding-top:76px;">
+  <div class="page-header-bg" style="background-image: url('https://static.wixstatic.com/media/11062b_55a3dd3960ea45d59dfa3dc3b7b15a05~mv2.jpg/v1/fill/w_1440,h_500,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_55a3dd3960ea45d59dfa3dc3b7b15a05~mv2.jpg');"></div>
+  <div class="page-header-overlay"></div>
+  <div class="container page-header-content">
+    <h1 class="page-header-title">Vare tjenester</h1>
+    <p class="page-header-sub">Vi utforer elektroinstallasjoner for naeringsbygg, bolig, fritidsbolig og maritim.</p>
+  </div>
+</div>
+
+<!-- SERVICES FULL GRID -->
+<section style="padding: clamp(80px, 10vw, 140px) 0; background: var(--bg);">
+  <div class="container">
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container cta-banner-inner">
+    <h2 class="reveal">Trenger du en elektriker?</h2>
+    <p class="reveal">Ta kontakt sa hjelper vi deg! Vi gir deg et uforpliktende tilbud.</p>
+    <a href="kontakt.html" class="btn btn-white reveal">Kontakt oss i dag</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="https://static.wixstatic.com/media/5cc71f_9879375fe9874569adaafe45ba5d0135~mv2.png/v1/fill/w_226,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/AnviLogoSvart-removebg-preview.png" alt="Anvi Elektro" width="140" height="55">
+        </div>
+        <p class="footer-tagline">Erfaren elektriker i Harstad-regionen. Vi er der nar du trenger oss.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Navigasjon</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Hjem</a></li>
+          <li><a href="tjenester.html">Tjenester</a></li>
+          <li><a href="kontakt.html">Kontakt oss</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Kontakt</h3>
+        <p class="footer-contact-item">Astafjordveien 500<br>9446 Grovfjord</p>
+        <p class="footer-contact-item">Dekningsomrade: Harstad, Narvik, Tjeldsund, Evenes</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy;2024 Anvi Elektro AS</p>
+      <p class="footer-credit">Nettside levert av <a href="https://dmarketing.no" target="_blank" rel="noopener">Dietrichs Marketing</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
